@@ -1,0 +1,14 @@
+# How far can a thermal tree carry entanglement?
+
+**A rare measurement record cannot extend the range.** On a tree with uniform graph-state coupling J, a pair of sites can share exactly as much concurrence on an ordinary run as on the best postselected branch.
+
+- Start with [the main result](README.md) for scale and interpretation.
+- Use [the experiment and theorem](science/README.md) for precise assumptions.
+- [How one successful branch becomes a channel with filters](science/branches.md)
+- [Why paired errors give the exact cutoff](science/uniform.md)
+- [What changes under unequal couplings](science/weighted.md)
+- [Learning guide](learning/README.md) and [milestones](learning/milestones.md) connect the worked example to the proof.
+- [Sources](references/README.md) compare models and identify imported results.
+- [Verification](verification/README.md) lists deterministic checks. Use [the code](verification/check.py) to rerun them.
+
+One copy is shared across separate laboratories. The exact formula assumes a tree with uniform contrast. A weighted bound handles unequal couplings, and a four-site example shows that switching from X to Y can restore entanglement.
